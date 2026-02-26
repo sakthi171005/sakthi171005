@@ -1,4 +1,9 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,100:4f46e5&height=160&section=header&text=Sakthivel%20P&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=First%20Year%20%7C%20B.Tech%20AI%20and%20Data%20Science%20%7C%20Tamil%20Nadu&descSize=15&descColor=c7d2fe&descAlignY=68)
+<p align="center">
+  <img 
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,100:4f46e5&height=160&section=header&text=Sakthivel%20P&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=First%20Year%20%7C%20B.Tech%20AI%20and%20Data%20Science%20%7C%20Tamil%20Nadu&descSize=15&descColor=c7d2fe&descAlignY=68"
+    width="100%"
+  />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sakthivel-p-b397683b3/">
@@ -96,8 +101,8 @@ AWS Cloud concepts      ████████████░░░░   found
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sakthi171005&show_icons=true&hide_border=true&bg_color=0d1117&title_color=6366f1&icon_color=0ea5e9&text_color=94a3b8&count_private=true" height="155" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakthi171005&layout=compact&hide_border=true&bg_color=0d1117&title_color=6366f1&text_color=94a3b8&langs_count=5" height="155" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sakthi171005&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakthi171005&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" height="165"/>
 </p>
 
 ---
@@ -128,4 +133,9 @@ AWS Cloud concepts      ████████████░░░░   found
 
 <p align="center"><i>First year student — learning one step at a time.</i></p>
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:1e1b4b&height=100&section=footer&animation=fadeIn)
+<p align="center">
+  <img 
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:1e1b4b&height=100&section=footer&animation=fadeIn"
+    width="100%"
+  />
+</p>
