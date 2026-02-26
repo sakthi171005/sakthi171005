@@ -1,225 +1,126 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=12,20,27&amp;height=200&amp;section=header&amp;text=Sakthivel%20P&amp;fontSize=72&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=42&amp;desc=B.Tech%20Artificial%20Intelligence%20%26%20Data%20Science%20%C2%B7%20First%20Year&amp;descSize=17&amp;descColor=cbd5e1&amp;descAlignY=67"/>
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,27&height=180&section=header&text=Sakthivel%20P&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=First%20Year%20%7C%20B.Tech%20AI%20and%20Data%20Science%20%7C%20Tamil%20Nadu&descSize=16&descColor=cbd5e1&descAlignY=68)
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=500&amp;size=15&amp;duration=3500&amp;pause=1000&amp;color=6366F1&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Building+mathematical+foundations+for+Machine+Learning;Exploring+Cloud+Computing+and+Generative+AI;Learning+by+implementing+%E2%80%94+one+algorithm+at+a+time;First+year+student+%7C+Tamil+Nadu%2C+India+%F0%9F%87%AE%F0%9F%87%B3" alt="Typing SVG" />
+
+![typing](https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=14&duration=3500&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Learning+Machine+Learning+foundations+step+by+step;Exploring+Cloud+Computing+and+Python+development;Building+strong+basics+before+moving+fast)
+
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sakthivel-p-b397683b3/" title="LinkedIn">
-    <img src="https://edent.github.io/SuperTinyIcons/images/svg/linkedin.svg" width="40" />
-  </a>&nbsp;&nbsp;
-  <a href="mailto:sakthi171005@gmail.com" title="Gmail">
-    <img src="https://edent.github.io/SuperTinyIcons/images/svg/gmail.svg" width="40" />
-  </a>&nbsp;&nbsp;
-  <a href="https://github.com/sakthi171005" title="GitHub">
-    <img src="https://edent.github.io/SuperTinyIcons/images/svg/github.svg" width="40" />
-  </a>&nbsp;&nbsp;
-  <a href="https://www.credly.com/users/sakthivel-perumal-v" title="Credly">
-    <img src="https://edent.github.io/SuperTinyIcons/images/svg/amazon_s3.svg" width="40" />
-  </a>
+<a href="https://www.linkedin.com/in/sakthivel-p-b397683b3/">![linkedin](https://cdn.simpleicons.org/linkedin/0A66C2)</a>&nbsp;&nbsp;
+<a href="mailto:sakthi171005@gmail.com">![gmail](https://cdn.simpleicons.org/gmail/EA4335)</a>&nbsp;&nbsp;
+<a href="https://github.com/sakthi171005">![github](https://cdn.simpleicons.org/github/181717)</a>&nbsp;&nbsp;
+<a href="https://www.credly.com/users/sakthivel-perumal-v">![credly](https://cdn.simpleicons.org/credly/FF6B00)</a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Year-First%20Year-6366f1?style=flat-square" />
-  <img src="https://img.shields.io/badge/Degree-B.Tech%20AI%20%26%20DS-0ea5e9?style=flat-square" />
-  <img src="https://img.shields.io/badge/Location-Tamil%20Nadu%2C%20India-10b981?style=flat-square" />
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-f59e0b?style=flat-square" />
-</p>
 
-<br>
+![badge1](https://img.shields.io/badge/First%20Year-B.Tech-6366f1?style=flat-square)
+![badge2](https://img.shields.io/badge/AI%20and%20Data%20Science-Student-0ea5e9?style=flat-square)
+![badge3](https://img.shields.io/badge/Tamil%20Nadu-India-10b981?style=flat-square)
+
+</p>
 
 ---
 
-## About
+## About Me
 
-I'm **Sakthivel P**, a first-year **B.Tech Artificial Intelligence &amp; Data Science** student with a clear focus: understand the fundamentals deeply before moving fast. My current work centers on implementing machine learning mathematics from scratch in Python — because knowing *why* an algorithm works matters more than knowing which library call to make.
+I'm **Sakthivel P**, a first-year B.Tech student in **Artificial Intelligence and Data Science**. I'm at the beginning of this journey and focused on building solid foundations — programming basics, mathematics for ML, and understanding how things work before jumping to advanced tools.
 
-I'm interested in the intersection of **machine learning**, **cloud infrastructure**, and **generative AI** — and I'm building toward all three, one solid concept at a time.
-
-<br>
+Right now I'm learning by doing small projects, practising Python, and exploring cloud basics through AWS.
 
 ---
 
 ## Skills
 
-<table>
-<tr>
-<td valign="top" width="50%">
+**Languages I know**
 
-**Languages**
+<a href="https://python.org">![python](https://cdn.simpleicons.org/python/3776AB)</a>&nbsp;&nbsp;
+<a href="https://en.wikipedia.org/wiki/C_(programming_language)">![c](https://cdn.simpleicons.org/c/00599C)</a>&nbsp;&nbsp;
+<a href="https://developer.mozilla.org/docs/Web/HTML">![html5](https://cdn.simpleicons.org/html5/E34F26)</a>&nbsp;&nbsp;
+<a href="https://developer.mozilla.org/docs/Web/CSS">![css3](https://cdn.simpleicons.org/css3/1572B6)</a>
 
-<a href="https://www.python.org" title="Python"><img src="https://edent.github.io/SuperTinyIcons/images/svg/python.svg" width="36" /></a>&nbsp;
-<a href="https://en.wikipedia.org/wiki/C_(programming_language)" title="C"><img src="https://edent.github.io/SuperTinyIcons/images/svg/c.svg" width="36" /></a>&nbsp;
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5"><img src="https://edent.github.io/SuperTinyIcons/images/svg/html5.svg" width="36" /></a>&nbsp;
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3"><img src="https://edent.github.io/SuperTinyIcons/images/svg/css3.svg" width="36" /></a>
+**Tools I use**
 
-<br><br>
+<a href="https://git-scm.com">![git](https://cdn.simpleicons.org/git/F05032)</a>&nbsp;&nbsp;
+<a href="https://github.com">![github](https://cdn.simpleicons.org/github/181717)</a>&nbsp;&nbsp;
+<a href="https://code.visualstudio.com">![vscode](https://cdn.simpleicons.org/visualstudiocode/007ACC)</a>&nbsp;&nbsp;
+<a href="https://jupyter.org">![jupyter](https://cdn.simpleicons.org/jupyter/F37626)</a>&nbsp;&nbsp;
+<a href="https://colab.research.google.com">![colab](https://cdn.simpleicons.org/googlecolab/F9AB00)</a>
 
-**Tools &amp; Platforms**
+**Currently exploring**
 
-<a href="https://git-scm.com" title="Git"><img src="https://edent.github.io/SuperTinyIcons/images/svg/git.svg" width="36" /></a>&nbsp;
-<a href="https://github.com" title="GitHub"><img src="https://edent.github.io/SuperTinyIcons/images/svg/github.svg" width="36" /></a>&nbsp;
-<a href="https://code.visualstudio.com" title="VS Code"><img src="https://edent.github.io/SuperTinyIcons/images/svg/visualstudiocode.svg" width="36" /></a>&nbsp;
-<a href="https://jupyter.org" title="Jupyter"><img src="https://edent.github.io/SuperTinyIcons/images/svg/python.svg" width="36" /></a>&nbsp;
-<a href="https://colab.research.google.com" title="Google Colab"><img src="https://edent.github.io/SuperTinyIcons/images/svg/colaboratory.svg" width="36" /></a>
-
-</td>
-<td valign="top" width="50%">
-
-**Mathematics for ML** *(active focus)*
-
-![Linear Algebra](https://img.shields.io/badge/Linear%20Algebra-6366f1?style=flat-square)
-![Calculus](https://img.shields.io/badge/Calculus-6366f1?style=flat-square)
-![Statistics](https://img.shields.io/badge/Statistics-6366f1?style=flat-square)
-![Probability](https://img.shields.io/badge/Probability-6366f1?style=flat-square)
-
-<br>
-
-**ML Fundamentals** *(learning)*
-
-<a href="https://numpy.org" title="NumPy"><img src="https://edent.github.io/SuperTinyIcons/images/svg/python.svg" width="36" /></a>&nbsp;
-<a href="https://scikit-learn.org" title="scikit-learn"><img src="https://edent.github.io/SuperTinyIcons/images/svg/python.svg" width="36" /></a>&nbsp;
-<a href="https://pandas.pydata.org" title="Pandas"><img src="https://edent.github.io/SuperTinyIcons/images/svg/python.svg" width="36" /></a>&nbsp;
-<a href="https://aws.amazon.com" title="AWS"><img src="https://edent.github.io/SuperTinyIcons/images/svg/amazon_s3.svg" width="36" /></a>
-
-</td>
-</tr>
-</table>
-
-<br>
+<a href="https://numpy.org">![numpy](https://cdn.simpleicons.org/numpy/013243)</a>&nbsp;&nbsp;
+<a href="https://pandas.pydata.org">![pandas](https://cdn.simpleicons.org/pandas/150458)</a>&nbsp;&nbsp;
+<a href="https://scikit-learn.org">![sklearn](https://cdn.simpleicons.org/scikitlearn/F7931E)</a>&nbsp;&nbsp;
+<a href="https://aws.amazon.com">![aws](https://cdn.simpleicons.org/amazonwebservices/FF9900)</a>
 
 ---
 
 ## Academic Projects
 
-> Coursework and self-practice implementations — the goal is understanding over output.
+> Small projects I built while learning — nothing fancy, just practice.
 
-<br>
+**Linear Algebra in Python**
+Implemented LU Decomposition, QR Decomposition, Eigenvalues and Eigenvectors, and Matrix Inverse from scratch using NumPy. The goal was to understand the maths behind ML, not just use the library.
 
-### <img src="https://edent.github.io/SuperTinyIcons/images/svg/python.svg" width="22" /> &nbsp;Linear Algebra Implementation Series
+**Linear Regression Practice**
+Built univariate and multivariate linear regression using scikit-learn. Learned about train/test splits, cost functions, and how to evaluate a model.
 
-**`Python` · `NumPy` · `Jupyter`**
-
-Implementing core matrix operations from scratch as a foundation for understanding how machine learning algorithms work mathematically. Each notebook explains the theory, derives the approach, then implements it in code.
-
-| Implementation | Concept |
-|---|---|
-| LU Decomposition | Factoring a matrix into lower &amp; upper triangular form |
-| QR Decomposition | Orthogonal decomposition via Gram-Schmidt process |
-| Eigenvalues &amp; Eigenvectors | Spectral decomposition and geometric interpretation |
-| Matrix Inverse | Gaussian elimination and invertibility conditions |
-
-<br>
-
-### <img src="https://edent.github.io/SuperTinyIcons/images/svg/python.svg" width="22" /> &nbsp;Linear Regression — Supervised Learning Fundamentals
-
-**`Python` · `scikit-learn` · `Matplotlib`**
-
-First hands-on implementation of a supervised learning algorithm. Covers the full pipeline: data preparation, model training, evaluation, and visualization.
-
-- **Univariate** — single-feature prediction, regression line plotting, residual analysis
-- **Multivariate** — extending to multiple features, comparing coefficients, performance metrics
-
-<br>
-
-### <img src="https://edent.github.io/SuperTinyIcons/images/svg/html5.svg" width="22" /> &nbsp;REST API Web Project
-
-**`HTML` · `CSS` · `REST API`**
-
-A basic front-end project that consumes a REST API and renders dynamic data — an early step toward building interfaces for AI-driven applications.
-
-<br>
+**Basic REST Web Project**
+A simple front-end project in HTML and CSS that fetches data from a REST API. My first step toward building web applications.
 
 ---
 
 ## Certification
 
-<a href="https://www.credly.com/users/sakthivel-perumal-v">
-  <img src="https://edent.github.io/SuperTinyIcons/images/svg/amazon_s3.svg" width="40" />
-</a>
-&nbsp;
-<a href="https://www.credly.com/users/sakthivel-perumal-v">
-  <img src="https://img.shields.io/badge/AWS%20Academy%20Cloud%20Foundations-Verified%20%C2%B7%20Credly-FF9900?style=flat-square&amp;logo=amazonaws&amp;logoColor=white" />
-</a>
+<a href="https://www.credly.com/users/sakthivel-perumal-v">![aws-cert](https://cdn.simpleicons.org/amazonwebservices/FF9900)</a>
+**AWS Academy Cloud Foundations** — [Verified on Credly](https://www.credly.com/users/sakthivel-perumal-v)
 
-<br><br>
-
-Completed **AWS Academy Cloud Foundations** — covering cloud computing models, AWS core services (compute, storage, networking), IAM, and security fundamentals. Verified digital badge on Credly.
-
-<br>
+Cloud computing concepts, AWS core services, networking, IAM, and security basics.
 
 ---
 
 ## Currently Learning
 
-```text
-NumPy & Pandas          ████████░░░░░░░░   Working through it
-Probability & Stats     ██████░░░░░░░░░░   Active study
-scikit-learn basics     █████░░░░░░░░░░░   Just started
-Matplotlib & Seaborn    ██████░░░░░░░░░░   Practising
-AWS Cloud concepts      ████████████░░░░   Foundations complete ✓
 ```
-
-<br>
+NumPy and Pandas        ████████░░░░░░░░   working through it
+Probability and Stats   ██████░░░░░░░░░░   active study
+scikit-learn            █████░░░░░░░░░░░   just started
+AWS Cloud concepts      ████████████░░░░   foundations done ✓
+```
 
 ---
 
 ## GitHub Stats
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=sakthi171005&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=6366f1&amp;icon_color=0ea5e9&amp;text_color=94a3b8&amp;count_private=true&amp;include_all_commits=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakthi171005&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=6366f1&amp;text_color=94a3b8&amp;langs_count=6" />
-</p>
 
-<p align="center">
-  <img width="56%" src="https://streak-stats.demolab.com/?user=sakthi171005&amp;theme=tokyonight&amp;hide_border=true&amp;background=0d1117&amp;ring=6366f1&amp;fire=f59e0b&amp;currStreakLabel=6366f1&amp;sideLabels=94a3b8&amp;dates=94a3b8" />
-</p>
+![stats](https://github-readme-stats.vercel.app/api?username=sakthi171005&show_icons=true&hide_border=true&bg_color=0d1117&title_color=6366f1&icon_color=0ea5e9&text_color=94a3b8&count_private=true)
+![langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sakthi171005&layout=compact&hide_border=true&bg_color=0d1117&title_color=6366f1&text_color=94a3b8&langs_count=5)
 
-<br>
+</p>
 
 ---
 
-## Future Goals
+## Goals
 
 ```
- 2025
-  ├── Complete NumPy, Pandas, and Matplotlib fundamentals
-  ├── Finish first end-to-end ML project with a real dataset
-  ├── Participate in a beginner Kaggle competition
-  └── AWS Cloud Practitioner Certification
-
- 2026
-  ├── Deep Learning and Neural Network fundamentals
-  ├── Natural Language Processing basics
-  ├── Explore Large Language Models and Generative AI
-  └── Land a Data Science or AI internship
-
- 2027 – 2028
-  ├── Advanced ML and Cloud specialization certifications
-  ├── Contribute to open source AI projects
-  └── Graduate with production-level project experience
+2025  →  Learn NumPy, Pandas, and build a small ML project
+2025  →  AWS Cloud Practitioner Certification
+2026  →  Explore Deep Learning and NLP basics
+2026  →  Find a Data Science internship
+2027+ →  Work on real AI projects and contribute to open source
 ```
-
-<br>
 
 ---
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sakthivel-p-b397683b3/" title="LinkedIn">
-    <img src="https://edent.github.io/SuperTinyIcons/images/svg/linkedin.svg" width="32" />
-  </a>&nbsp;&nbsp;
-  <a href="mailto:sakthi171005@gmail.com" title="Gmail">
-    <img src="https://edent.github.io/SuperTinyIcons/images/svg/gmail.svg" width="32" />
-  </a>&nbsp;&nbsp;
-  <a href="https://github.com/sakthi171005" title="GitHub">
-    <img src="https://edent.github.io/SuperTinyIcons/images/svg/github.svg" width="32" />
-  </a>
+<a href="https://www.linkedin.com/in/sakthivel-p-b397683b3/">![linkedin](https://cdn.simpleicons.org/linkedin/0A66C2)</a>&nbsp;&nbsp;
+<a href="mailto:sakthi171005@gmail.com">![gmail](https://cdn.simpleicons.org/gmail/EA4335)</a>&nbsp;&nbsp;
+<a href="https://github.com/sakthi171005">![github](https://cdn.simpleicons.org/github/181717)</a>
 </p>
 
-<p align="center">
-  <i>First year — strong foundation being built deliberately, not quickly.</i>
-  <br><br>
-  <sub>Tamil Nadu, India 🇮🇳 · <a href="https://github.com/sakthi171005">@sakthi171005</a></sub>
-</p>
+<p align="center"><i>First year student — learning one step at a time.</i></p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=12,20,27&amp;height=110&amp;section=footer&amp;animation=fadeIn"/>
+![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,27&height=100&section=footer&animation=fadeIn)
